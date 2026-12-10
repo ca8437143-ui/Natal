@@ -1,0 +1,6 @@
+{
+  "name": "Natal à Mesa — Receitas de Natal",
+  "description": "Página de vendas do PDF Natal à Mesa com 200 receitas de Natal para pessoas com diabetes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
